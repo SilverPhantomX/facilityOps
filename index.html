@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FacilityOps Pro - Instalaciones Inteligentes, Gestión sin Esfuerzo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#faf8ff",
+                      "on-primary-fixed": "#001848",
+                      "on-secondary-fixed": "#2f1500",
+                      "on-surface-variant": "#434652",
+                      "outline-variant": "#c4c6d4",
+                      "surface-dim": "#d7d9ea",
+                      "primary-container": "#003d9b",
+                      "on-secondary-fixed-variant": "#6e3900",
+                      "surface-container-low": "#f3f2ff",
+                      "on-secondary-container": "#713b00",
+                      "tertiary-container": "#004e32",
+                      "primary-fixed": "#dae2ff",
+                      "inverse-on-surface": "#eff0ff",
+                      "surface-container-highest": "#e0e1f3",
+                      "surface-tint": "#2f59b7",
+                      "primary": "#00296d",
+                      "surface-variant": "#e0e1f3",
+                      "surface-header": "#faf9ff",
+                      "status-critical": "#ba1a1a",
+                      "inverse-surface": "#2d303d",
+                      "surface-bright": "#faf8ff",
+                      "error": "#ba1a1a",
+                      "secondary-container": "#fda458",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "on-surface": "#181b27",
+                      "tertiary-fixed": "#adf1ca",
+                      "on-primary-container": "#91afff",
+                      "inverse-primary": "#b2c5ff",
+                      "on-tertiary-container": "#7dbe9a",
+                      "primary-fixed-dim": "#b2c5ff",
+                      "status-warning": "#613100",
+                      "secondary": "#914d00",
+                      "surface-container": "#ebedff",
+                      "surface-card": "#ffffff",
+                      "surface": "#faf8ff",
+                      "status-success": "#006844",
+                      "on-tertiary-fixed-variant": "#065135",
+                      "surface-container-lowest": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed": "#ffdcc3",
+                      "secondary-fixed-dim": "#ffb77d",
+                      "tertiary-fixed-dim": "#92d5af",
+                      "on-tertiary-fixed": "#002113",
+                      "error-container": "#ffdad6",
+                      "outline": "#747783",
+                      "on-error": "#ffffff",
+                      "surface-container-high": "#e5e7f9",
+                      "on-background": "#181b27",
+                      "on-primary-fixed-variant": "#08409e",
+                      "tertiary": "#003521",
+                      "on-primary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "16px",
+                      "base": "4px",
+                      "xs": "4px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "32px",
+                      "lg": "24px",
+                      "sm": "8px",
+                      "xl": "32px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "headline-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "14px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* Subtle pattern for hero background */
+        .hero-pattern {
+            background-color: #faf8ff;
+            background-image: radial-gradient(#c4c6d4 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        
+        /* Glassmorphism utility */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col pt-14">
+    <!-- TopAppBar -->
+    <header class="bg-surface-header border-b border-outline-variant fixed top-0 w-full z-50 transition-all duration-300 shadow-sm" id="main-nav">
+    <div class="flex items-center justify-between px-md md:px-xl h-14 w-full max-w-7xl mx-auto">
+    <div class="flex items-center gap-sm">
+    
+    <span class="text-headline-md font-headline-md font-bold text-primary">FacilityOps Pro</span>
+    </div>
+    <!-- Desktop Nav -->
+    <nav class="hidden md:flex items-center gap-lg h-full">
+    <a class="text-on-surface-variant hover:text-primary transition-colors font-body-lg text-body-lg flex items-center h-full border-b-2 border-transparent hover:border-primary" href="#features">Características</a>
+    <a class="text-on-surface-variant hover:text-primary transition-colors font-body-lg text-body-lg flex items-center h-full border-b-2 border-transparent hover:border-primary" href="#how-it-works">Cómo Funciona</a>
+    </nav>
+    <button class="bg-primary text-on-primary font-label-md text-label-md px-lg py-sm rounded-full shadow-sm hover:bg-on-primary-fixed hover:shadow-md transition-all active:scale-95 duration-150 flex items-center gap-xs">
+                    Empezar
+                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+    </button>
+    </div>
+    </header>
+    <main class="flex-grow">
+    <!-- Hero Section -->
+    <section class="hero-pattern relative overflow-hidden pt-xl pb-24 md:pt-24 md:pb-32 lg:pt-32 lg:pb-40">
+    <div class="max-w-7xl mx-auto px-md md:px-xl relative z-10">
+    <div class="grid lg:grid-cols-2 gap-xl lg:gap-24 items-center">
+    <div class="flex flex-col items-start text-left space-y-lg max-w-2xl">
+    <div class="inline-flex items-center gap-xs bg-surface-container px-sm py-xs rounded-full border border-outline-variant text-primary font-label-sm text-label-sm">
+    <span class="material-symbols-outlined text-[14px]">sensors</span>
+                                Nuevo: Integración IoT en tiempo real
+                            </div>
+    <h1 class="font-display-lg text-display-lg text-on-background lg:text-[48px] lg:leading-[56px] lg:tracking-tight font-extrabold text-balance">
+                                Instalaciones Inteligentes, <br class="hidden lg:block">
+    <span class="text-primary">Gestión sin Esfuerzo.</span>
+    </h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant text-balance max-w-xl">
+                                Transforma tus operaciones de mantenimiento con alertas de sensores en tiempo real y análisis predictivos. Monitorea umbrales, despacha equipos instantáneamente y optimiza la asignación de recursos desde un panel profesional único.
+                            </p>
+    <div class="flex flex-col sm:flex-row gap-md pt-sm w-full sm:w-auto">
+    <button class="bg-primary text-on-primary font-body-lg text-body-lg px-xl py-md rounded-lg shadow-sm hover:bg-on-primary-fixed hover:shadow-md transition-all active:scale-95 duration-150 flex items-center justify-center gap-sm w-full sm:w-auto">
+                                    Comenzar Gratis
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+    </button>
+    <button class="bg-surface-container text-on-surface font-body-lg text-body-lg px-xl py-md rounded-lg border border-outline-variant hover:bg-surface-container-high transition-all active:scale-95 duration-150 flex items-center justify-center gap-sm w-full sm:w-auto">
+    <span class="material-symbols-outlined">play_circle</span>
+                                    Ver Demo
+                                </button>
+    </div>
+    <div class="flex items-center gap-md pt-lg mt-lg border-t border-outline-variant w-full">
+    <div class="flex -space-x-3">
+    <img alt="User Avatar" class="w-10 h-10 rounded-full border-2 border-surface shadow-sm" data-alt="Close up headshot of a professional young woman with light skin and dark hair smiling. The lighting is soft and natural, suited for a corporate headshot on a modern interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSr2G-HoCUff9cxEUW3YHD9KIL41CTDFNBWy_YG54NMbtOXrsgVkZJc7znqiPqOykwFYZcQOowjUKss3i6wsK7800GnYxEyB8W1P2Pe_qLo9o1gfnw48qsDEmBVXbo04HGUxYDs83OAi_Gpw2z4x8d9Xbgqla5EWRbz8mJRsiOWtmHOmDYglvPvQy0FSAfwmIsMg-3psy6IyVmo32fYt6L4ZzHf0TPzHxf5iIXxvXLDq1rslWeKNO8ChY3HAZe59n6MfhflI-0BZk">
+    <img alt="User Avatar" class="w-10 h-10 rounded-full border-2 border-surface shadow-sm" data-alt="Close up headshot of a professional young man with dark skin and short hair smiling. The lighting is bright and clean, typical of modern corporate photography styles used in enterprise UI design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7OSbYUZl20s92ehQTwiIseLS0BAkfjUStGBORGT27ohZZdl4QC8xZUL6tRnMtxL5WZcwGoGhoMPuo38msxtaYR1yJw2HScdxsBRehK-xQobhEC5f0wDBSN5aLvKJVWT8580GEXV5hE4gAFlo848Uj-Us-_w_x_crOrmkLld602Qb4NW2Mo5X2p3bqT_wth4SVyKkyouDlIea1VXYoz-pcWpEQAqw2ehA-hOhXur4OANF_WiEpqEmeQnhoL-p17bAQ3j6jiDmp1ZI">
+    <img alt="User Avatar" class="w-10 h-10 rounded-full border-2 border-surface shadow-sm" data-alt="Close up headshot of a professional older woman with light skin and short blonde hair smiling confidently. The image is high-contrast and professional, matching a reliable corporate software aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMIJgEAcNGI9sz4nhBKYXkQaUuLzkhG6OF1F9NmugAlC2ExRpVkPzLtNbD5D21_LqX2b5ctzfgUUWtIS4xtKyuFkQkAnYdL8r1399WwwUkkEBU8J9htc_PVUMRaYt_tzP6vpOxweEZKv4uTP5eo9QVF3V6lrJJUaoaanYrUUYTI9Y-6GjcjyPUc8SlQnpNcF80NGHJhSgg8osB99Xy-f_d9Z8L8XfoqN2mARo2afErCVnmzHzNOxm7TfudREcpZMRPszzda2OIxMg">
+    </div>
+    <div class="flex flex-col">
+    <div class="flex text-secondary-container">
+    <span class="material-symbols-outlined filled-icon text-[16px]">star</span>
+    <span class="material-symbols-outlined filled-icon text-[16px]">star</span>
+    <span class="material-symbols-outlined filled-icon text-[16px]">star</span>
+    <span class="material-symbols-outlined filled-icon text-[16px]">star</span>
+    <span class="material-symbols-outlined filled-icon text-[16px]">star</span>
+    </div>
+    <span class="font-label-sm text-label-sm text-on-surface-variant">Confiado por más de 500 gerentes de instalaciones</span>
+    </div>
+    </div>
+    </div>
+    <!-- Abstract Bento Hero Visual -->
+    <div class="relative w-full aspect-square lg:aspect-[4/3] max-w-2xl mx-auto lg:mx-0 mt-xl lg:mt-0">
+    <div class="absolute inset-0 bg-gradient-to-tr from-primary-container/20 to-tertiary-container/10 rounded-[2rem] transform rotate-3"></div>
+    <div class="absolute inset-0 grid grid-cols-2 grid-rows-2 gap-md p-md">
+    <!-- Main Dashboard Card -->
+    <div class="col-span-2 row-span-1 glass-card rounded-xl shadow-lg p-lg flex flex-col justify-between overflow-hidden relative">
+    <div class="flex justify-between items-start">
+    <div>
+    <h3 class="font-headline-sm text-headline-sm text-on-surface">Baño 3, segundo piso</h3>
+    <p class="font-body-md text-body-md text-on-surface-variant">Métricas en tiempo real</p>
+    </div>
+    <span class="bg-tertiary-container/20 text-tertiary font-label-md px-sm py-xs rounded-full flex items-center gap-xs">
+    <span class="w-2 h-2 rounded-full bg-status-success animate-pulse"></span>
+                                            Óptimo
+                                        </span>
+    </div>
+    <div class="flex gap-lg items-end mt-lg">
+    <div class="flex-1 space-y-xs">
+    <div class="flex justify-between text-label-sm text-on-surface-variant">
+    <span>Insumo</span>
+    <span>30%</span>
+    </div>
+    <div class="w-full bg-surface-container-high rounded-full h-1.5">
+    <div class="bg-primary h-1.5 rounded-full" style="width: 45%"></div>
+    </div>
+    </div>
+    
+    </div>
+    </div>
+    <!-- Alert Card -->
+    <div class="col-span-1 row-span-1 glass-card rounded-xl shadow-lg p-md flex flex-col justify-center items-center text-center gap-sm">
+    <div class="w-12 h-12 rounded-full bg-error-container text-error flex items-center justify-center mb-sm">
+    <span class="material-symbols-outlined filled-icon">warning</span>
+    </div>
+    <h4 class="font-body-lg text-body-lg text-on-surface font-semibold">Reemplazar producto</h4>
+    <p class="font-label-md text-label-md text-on-surface-variant">Unidad 4B • Vence Hoy</p>
+    </div>
+    <!-- Utilization Card -->
+    <div class="col-span-1 row-span-1 glass-card rounded-xl shadow-lg p-md flex flex-col justify-between">
+    <div class="flex items-center gap-sm text-primary">
+    <span class="material-symbols-outlined">analytics</span>
+    <span class="font-label-md text-label-md">Uso del producto</span>
+    </div>
+    <div class="flex items-end gap-sm">
+    <span class="font-display-lg text-display-lg text-on-surface">7</span>
+    <span class="font-label-sm text-label-sm text-status-success flex items-center pb-1">
+    reposiciones realizadas del insumo a lo largo del día</span>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Trusted By Section -->
+    <section class="border-y border-outline-variant bg-surface-container-lowest py-lg">
+    
+    </section>
+    <!-- Value Propositions (Features) -->
+    <section class="py-24 bg-surface relative overflow-hidden" id="features">
+    <div class="max-w-7xl mx-auto px-md md:px-xl">
+    <div class="text-center max-w-2xl mx-auto mb-20">
+    <h2 class="font-display-lg text-display-lg text-on-background font-bold mb-md">Herramientas Profesionales para Operaciones simples</h2>
+    <p class="font-body-lg text-body-lg text-on-surface-variant">Reemplazamos las conjeturas con datos reales. Nuestro sensor profesional asegura un funcionamiento constante y durable, junto a nuestra app que incluye una interfaz sencilla de leer resultando en una experiencia satisfactoria.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-lg">
+    <!-- Feature 1 -->
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-lg hover:shadow-md transition-shadow group">
+    <div class="w-14 h-14 rounded-xl bg-primary-fixed flex items-center justify-center text-on-primary-fixed mb-lg group-hover:scale-110 transition-transform">
+    <span class="material-symbols-outlined filled-icon text-[32px]">monitor_heart</span>
+    </div>
+    <h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Monitoreo en Tiempo Real</h3>
+    <p class="font-body-md text-body-md text-on-surface-variant">La telemetría continua de miles de sensores se transmite directamente a tu panel, dándote un pulso en vivo de cada metro cuadrado de tu operación.</p>
+    </div>
+    <!-- Feature 2 -->
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-lg hover:shadow-md transition-shadow group">
+    <div class="w-14 h-14 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed mb-lg group-hover:scale-110 transition-transform">
+    <span class="material-symbols-outlined filled-icon text-[32px]">tune</span>
+    </div>
+    <h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Configuración simple</h3>
+    <p class="font-body-md text-body-md text-on-surface-variant">Configura de forma sencilla para definir parámetros de funcionamiento óptimos. El sistema notifica de forma automatica cuando la cantidad de producto baja del umbral indicado.</p>
+    </div>
+    <!-- Feature 3 -->
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-lg hover:shadow-md transition-shadow group">
+    <div class="w-14 h-14 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed mb-lg group-hover:scale-110 transition-transform">
+    <span class="material-symbols-outlined filled-icon text-[32px]">notifications_active</span>
+    </div>
+    <h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Notificaciones Instantáneas</h3>
+    <p class="font-body-md text-body-md text-on-surface-variant">Evita las rondas innecesarias y el cansansio físico. Las alertas urgentes se enrutan inmediatamente al personal adecuado en función de la ubicación, el horario de turnos y el nivel de stock.</p>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- How it Works -->
+    <section class="py-24 bg-surface-container-lowest border-y border-outline-variant" id="how-it-works">
+    <div class="max-w-7xl mx-auto px-md md:px-xl">
+    <div class="flex flex-col md:flex-row gap-20 items-center">
+    <div class="flex-1 space-y-12 w-full">
+    <div class="max-w-lg">
+    <h2 class="font-display-lg text-display-lg text-on-background font-bold mb-md">Flujo de Trabajo Sistemático. <br>Cero Fricción.</h2>
+    <p class="font-body-lg text-body-lg text-on-surface-variant">Implementa en días, no en meses. Nuestro producto está diseñado para una rápida implementación y una monitarización inmediata.</p>
+    </div>
+    <div class="space-y-lg relative before:absolute before:inset-y-0 before:left-[19px] before:w-[2px] before:bg-outline-variant">
+    <!-- Step 1 -->
+    <div class="relative pl-16">
+    <div class="absolute left-0 top-0 w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline-sm font-bold shadow-sm z-10">1</div>
+    <h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Conectar Infraestructura</h4>
+    <p class="font-body-md text-body-md text-on-surface-variant">Sincroniza tus dispositivos IoT existentes o instala nuestros hubs plug-and-play. La integración de API con sistemas heredados toma minutos.</p>
+    </div>
+    <!-- Step 2 -->
+    <div class="relative pl-16">
+    <div class="absolute left-0 top-0 w-10 h-10 rounded-full bg-surface-container-highest border border-outline-variant text-on-surface flex items-center justify-center font-headline-sm font-bold z-10">2</div>
+    <h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Monitorear y Analizar stock</h4>
+    <p class="font-body-md text-body-md text-on-surface-variant">El sistema establece líneas base dependiendo del gusto del usuario. Los paneles visuales convierten datos complejos de instalaciones en información sencilla de leer.</p>
+    </div>
+    <!-- Step 3 -->
+    <div class="relative pl-16">
+    <div class="absolute left-0 top-0 w-10 h-10 rounded-full bg-surface-container-highest border border-outline-variant text-on-surface flex items-center justify-center font-headline-sm font-bold z-10">3</div>
+    <h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Reponer insumos</h4>
+    <p class="font-body-md text-body-md text-on-surface-variant">Las notificaciones automatizadas facilita a los empleado cuando se necesitan, permitiendo a los usuarios contar con insumos constantemente.</p>
+    </div>
+    </div>
+    </div>
+    <div class="flex-1 w-full max-w-lg md:max-w-none">
+    <!-- Abstract App Mockup -->
+    <div class="bg-surface-container border border-outline-variant rounded-2xl p-sm shadow-xl aspect-[4/3] relative overflow-hidden">
+    <!-- Mockup Header -->
+    <div class="bg-surface-container-lowest rounded-t-xl border-b border-outline-variant p-sm flex items-center gap-sm">
+    <div class="flex gap-1.5">
+    <div class="w-3 h-3 rounded-full bg-error/50"></div>
+    <div class="w-3 h-3 rounded-full bg-secondary-container/50"></div>
+    <div class="w-3 h-3 rounded-full bg-status-success/50"></div>
+    </div>
+    <div class="bg-surface-container px-lg py-xs rounded text-label-sm text-on-surface-variant mx-auto flex-grow max-w-[200px] text-center font-mono">
+                                        app.facilityops.pro
+                                    </div>
+    </div>
+    <!-- Mockup Body (Bento Style) -->
+    <div class="bg-surface-container-lowest h-full rounded-b-xl p-md grid grid-cols-3 grid-rows-3 gap-sm">
+    <!-- Sidebar -->
+    <div class="col-span-1 row-span-3 bg-surface-container-low rounded-lg p-sm space-y-sm">
+    <div class="h-6 w-3/4 bg-primary-container/20 rounded mb-lg"></div>
+    <div class="h-8 w-full bg-primary/10 rounded flex items-center px-sm gap-xs"><span class="w-4 h-4 bg-primary rounded-sm"></span><div class="h-2 w-1/2 bg-primary rounded"></div></div>
+    <div class="h-8 w-full bg-surface-container rounded flex items-center px-sm gap-xs"><span class="w-4 h-4 bg-outline-variant rounded-sm"></span><div class="h-2 w-2/3 bg-outline-variant rounded"></div></div>
+    <div class="h-8 w-full bg-surface-container rounded flex items-center px-sm gap-xs"><span class="w-4 h-4 bg-outline-variant rounded-sm"></span><div class="h-2 w-1/2 bg-outline-variant rounded"></div></div>
+    </div>
+    <!-- Main Graph -->
+    <div class="col-span-2 row-span-2 bg-surface-container-low rounded-lg p-sm flex flex-col">
+    <div class="flex justify-between items-center mb-sm">
+    <div class="h-4 w-1/3 bg-outline-variant rounded"></div>
+    <div class="h-6 w-16 bg-surface-container-highest rounded-full"></div>
+    </div>
+    <div class="flex-grow flex items-end gap-1">
+    <div class="w-full bg-tertiary-container/30 rounded-t h-[40%]"></div>
+    <div class="w-full bg-tertiary-container/40 rounded-t h-[60%]"></div>
+    <div class="w-full bg-tertiary-container/50 rounded-t h-[30%]"></div>
+    <div class="w-full bg-primary/40 rounded-t h-[80%]"></div>
+    <div class="w-full bg-primary/60 rounded-t h-[90%]"></div>
+    <div class="w-full bg-primary rounded-t h-[100%]"></div>
+    <div class="w-full bg-primary/80 rounded-t h-[70%]"></div>
+    </div>
+    </div>
+    <!-- Mini Stats -->
+    <div class="col-span-1 row-span-1 bg-error-container/30 rounded-lg p-sm flex flex-col justify-center">
+    <div class="h-3 w-1/2 bg-error/50 rounded mb-xs"></div>
+    <div class="h-6 w-3/4 bg-error rounded"></div>
+    </div>
+    <div class="col-span-1 row-span-1 bg-surface-container-low rounded-lg p-sm flex flex-col justify-center">
+    <div class="h-3 w-1/2 bg-outline-variant rounded mb-xs"></div>
+    <div class="h-6 w-2/3 bg-on-surface-variant rounded"></div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+    <!-- Final CTA -->
+    <section class="py-24 bg-primary text-on-primary relative overflow-hidden">
+    <!-- Decorative background elements -->
+    <div class="absolute top-0 right-0 -mt-20 -mr-20 w-64 h-64 bg-primary-fixed rounded-full blur-3xl opacity-20"></div>
+    <div class="absolute bottom-0 left-0 -mb-20 -ml-20 w-80 h-80 bg-tertiary-fixed rounded-full blur-3xl opacity-20"></div>
+    <div class="max-w-4xl mx-auto px-md md:px-xl text-center relative z-10">
+    <h2 class="font-display-lg text-display-lg font-bold mb-md">¿Listo para optimizar tus operaciones?</h2>
+    <p class="font-body-lg text-body-lg text-primary-fixed-dim mb-xl max-w-2xl mx-auto">
+                        Únete a cientos de gerentes de instalaciones que han pasado del mantenimiento reactivo a la gestión proactiva. Comienza tu prueba gratuita hoy.
+                    </p>
+    
+    </div>
+    </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-surface-container-highest border-t border-outline-variant w-full mt-auto">
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-center px-md md:px-xl py-xl w-full max-w-7xl mx-auto gap-lg">
+    <div class="flex flex-col gap-sm">
+    <span class="text-headline-sm font-headline-sm font-bold text-on-surface flex items-center gap-xs">
+    
+                        FacilityOps Pro
+                    </span>
+    <span class="font-body-md text-body-md text-on-surface-variant">© 2026 FacilityOps Pro. Todos los derechos reservados.</span>
+    </div>
+    
+    </div>
+    </footer>
+    <script>
+            // Simple scroll effect for top nav
+            window.addEventListener('scroll', () => {
+                const nav = document.getElementById('main-nav');
+                if (window.scrollY > 10) {
+                    nav.classList.add('shadow-md');
+                    nav.classList.remove('shadow-sm');
+                } else {
+                    nav.classList.remove('shadow-md');
+                    nav.classList.add('shadow-sm');
+                }
+            });
+        </script>
+    </body>
